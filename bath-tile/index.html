@@ -174,6 +174,8 @@ h3{font-weight:600;font-size:1.2rem;line-height:1.25;margin:0}
   repeating-linear-gradient(90deg,rgba(0,0,0,.09) 0 2px,transparent 2px 120px),
   repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 2px,transparent 2px 24px),
   linear-gradient(90deg,#B89470,#C9A77F 30%,#AE8A65 60%,#C3A07A)}
+.ph{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:1.3rem;background:#E7E4DE}
+.eg{margin:1.4rem 0 0;font-size:.9rem;color:#7A8380}
 .cat h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin-bottom:.5rem;letter-spacing:-.01em}
 .cat p{margin:0;color:var(--muted)}
 .brand{color:var(--green);font-weight:600;text-underline-offset:3px}
@@ -186,10 +188,11 @@ h3{font-weight:600;font-size:1.2rem;line-height:1.25;margin:0}
       <p>See tiles at full size, run your hand over the finish and hold samples up against your bathroom suite before you buy.</p>
     </div>
     <div class="cats">
-      <article class="cat"><div class="swatch tiles" aria-hidden="true"></div><h3>Tiles</h3><p>Wall and floor tiles for bathrooms, kitchens, hallways and everywhere in between, including Italian porcelain from <a class="brand" href="https://www.ceramicarondine.it/en/" target="_blank" rel="noopener">Ceramica Rondine</a>.</p></article>
-      <article class="cat"><div class="swatch baths" aria-hidden="true"></div><h3>Bathrooms</h3><p>Suites, showers, vanity units, taps and the fittings that finish a bathroom off, including classic ranges from <a class="brand" href="https://www.burlingtonbathrooms.com/" target="_blank" rel="noopener">Burlington</a>.</p></article>
-      <article class="cat"><div class="swatch floors" aria-hidden="true"></div><h3>Flooring</h3><p>Flooring to carry the look through the rest of the house.</p></article>
+      <article class="cat"><img class="ph" src="img/walk-in-shower.jpg" alt="White metro wall tiles in a walk-in shower" loading="lazy"><h3>Tiles</h3><p>Wall and floor tiles for bathrooms, kitchens, hallways and everywhere in between, including Italian porcelain from <a class="brand" href="https://www.ceramicarondine.it/en/" target="_blank" rel="noopener">Ceramica Rondine</a>.</p></article>
+      <article class="cat"><img class="ph" src="img/classic-bathroom.jpg" alt="Classic bathroom with freestanding bath and patterned floor tiles" loading="lazy"><h3>Bathrooms</h3><p>Suites, showers, vanity units, taps and the fittings that finish a bathroom off, including classic ranges from <a class="brand" href="https://www.burlingtonbathrooms.com/" target="_blank" rel="noopener">Burlington</a>.</p></article>
+      <article class="cat"><img class="ph" src="img/stone-wood.jpg" alt="Wood-effect floor tiles with stone-effect walls" loading="lazy"><h3>Flooring</h3><p>Flooring to carry the look through the rest of the house.</p></article>
     </div>
+    <p class="eg">Example images from brands we stock.</p>
   </div>
 </section>
 
@@ -216,6 +219,57 @@ h3{font-weight:600;font-size:1.2rem;line-height:1.25;margin:0}
       <li><div><h3>Choose in the showroom</h3><p>Tiles, suites and fittings side by side, so it all goes together.</p></div></li>
       <li><div><h3>Delivered when you need it</h3><p>To your door or your site, ready for your tiler and plumber.</p></div></li>
     </ol>
+  </div>
+</section>
+
+
+<style>
+.gallery{padding:clamp(4rem,8vw,6.5rem) 0}
+.gallery h2{margin-bottom:.6rem}
+.gallery .sub{margin:0 0 2.2rem;color:var(--muted);font-size:1.1rem;max-width:52ch}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:280px 280px;gap:1rem}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#E7E4DE}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:.8rem;bottom:.8rem;background:rgba(255,255,255,.94);padding:.35rem .7rem;border-radius:6px;font-size:.88rem;font-weight:600}
+.gal .wide{grid-column:span 2}
+.gal .tall{grid-row:span 2}
+.gallery .eg{margin-top:1rem}
+@media (max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:1}.gal .wide{grid-column:span 2;aspect-ratio:16/10}.gal .tall{grid-row:auto}}
+</style>
+<section class="gallery" aria-labelledby="g-h">
+  <div class="wrap">
+    <h2 id="g-h">Ideas for your bathroom</h2>
+    <p class="sub">A taste of the looks you can put together from the ranges in our showroom.</p>
+    <div class="gal">
+      <figure class="wide"><img src="img/quadrant-shower.jpg" alt="Offset quadrant shower enclosure with a brushed bronze frame" loading="lazy"><figcaption>Quadrant shower in brushed bronze</figcaption></figure>
+      <figure class="tall"><img src="img/smart-toilet.jpg" alt="Wall-hung smart toilet in a warm brown bathroom" loading="lazy"><figcaption>Wall-hung smart toilet</figcaption></figure>
+      <figure><img src="img/brass-tap.jpg" alt="Brushed brass basin mixer tap" loading="lazy"><figcaption>Brushed brass basin mixer</figcaption></figure>
+      <figure><img src="img/navy-furniture.jpg" alt="Navy fitted bathroom furniture with matt black handles" loading="lazy"><figcaption>Fitted furniture in navy</figcaption></figure>
+    </div>
+    <p class="eg">Example images from brands we stock.</p>
+  </div>
+</section>
+
+<style>
+.brands{border-top:1px solid #E4E1DA;border-bottom:1px solid #E4E1DA;padding:2.6rem 0}
+.brands h2{font-size:1.05rem;font-family:var(--sans);font-weight:600;color:var(--muted);letter-spacing:0;margin:0 0 1.4rem;text-align:center}
+.brands ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.5rem 2rem;align-items:center}
+.brands li{display:grid;place-items:center;height:64px}
+.brands img{max-width:100%;max-height:52px;object-fit:contain;filter:grayscale(1) contrast(1.1);opacity:.8;mix-blend-mode:multiply}
+.brands li.sm img{max-height:38px}
+@media (max-width:760px){.brands ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="brands" aria-labelledby="br-h">
+  <div class="wrap">
+    <h2 id="br-h">Brands in the showroom</h2>
+    <ul>
+      <li><img src="img/burlington.png" alt="Burlington" loading="lazy"></li>
+      <li><img src="img/rondine.png" alt="Ceramica Rondine" loading="lazy"></li>
+      <li class="sm"><img src="img/duravit.png" alt="Duravit" loading="lazy"></li>
+      <li class="sm"><img src="img/st-james.svg" alt="St James" loading="lazy"></li>
+      <li class="sm"><img src="img/scudo.png" alt="Scudo" loading="lazy"></li>
+      <li><img src="img/flair.png" alt="Flair" loading="lazy"></li>
+    </ul>
   </div>
 </section>
 
